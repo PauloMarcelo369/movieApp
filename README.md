@@ -1,4 +1,4 @@
-# 📱 Meu App – Prints das Telas
+# 📱 MovieApp – Prints das Telas
 
 Este README apresenta as telas do aplicativo, localizadas na pasta `Prints_mobile`.
 
